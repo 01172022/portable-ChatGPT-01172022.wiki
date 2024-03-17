@@ -1,4 +1,3 @@
-Feature of Portable EdgeAI Device
 
 Capable of recognizing and understanding human speech inputs, enabling voice interaction functionality.
 
