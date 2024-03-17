@@ -4,6 +4,5 @@
 
 3. **Incorporated into Language Translation Devices**:Incorporated into portable `language translation devices`, allowing users to have natural conversations in different languages. Users can speak into the device, and ChatGPT translates their speech into the desired language, enabling seamless communication in diverse environments such as travel, business meetings, or international conferences.
 
-![](
-![image](https://github.com/01172022/portable-ChatGPT-01172022/assets/162575237/22989de7-1dad-45e7-8a64-6243134dc950)
+![](https://github.com/01172022/portable-ChatGPT-01172022/assets/162575237/22989de7-1dad-45e7-8a64-6243134dc950)
 )
