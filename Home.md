@@ -21,3 +21,8 @@ AMB82-MINI :
 2. **Integrated AI Accelerator**: The RTL8735B includes an integrated AI accelerator, enabling on-device machine learning and AI inference tasks, enhancing edge computing capabilities.
 
 3. **Scalability and Customization**: The RTL8735B platform offers scalability and customization options, allowing developers to tailor their solutions to specific application requirements and scale as needed.
+
+###
+**Applications of portable ChatGPT**
+1. Incorporated into glasses, allowing users to summon an AI assistant anytime, anywhere--- Vision PRO from Apple.
+
