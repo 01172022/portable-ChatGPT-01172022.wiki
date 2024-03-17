@@ -4,5 +4,6 @@
 
 3. **Incorporated into Language Translation Devices**:Incorporated into portable `language translation devices`, allowing users to have natural conversations in different languages. Users can speak into the device, and ChatGPT translates their speech into the desired language, enabling seamless communication in diverse environments such as travel, business meetings, or international conferences.
 
-![  ]( https://www.apple.com/newsroom/videos/media/rotation/posters/Apple-WWDC23-Vision-Pro-rotation-230605.jpg.large_2x.jpg ）
+![]
+( https://www.apple.com/newsroom/videos/media/rotation/posters/Apple-WWDC23-Vision-Pro-rotation-230605.jpg.large_2x.jpg ）
 
