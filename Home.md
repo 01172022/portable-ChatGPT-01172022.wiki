@@ -1,6 +1,7 @@
 Edge-AI MCU Capstone Projects
 
-#Feature of Portable EdgeAI Device
+# 
+Feature of Portable EdgeAI Device
 1. Capable of recognizing and understanding human speech inputs, enabling voice interaction functionality.
 
 2. The device may support expandable features or additional components to meet various user needs.
