@@ -24,5 +24,8 @@ AMB82-MINI :
 
 ###
 **Applications of portable ChatGPT**
-1. Incorporated into glasses, allowing users to summon an AI assistant anytime, anywhere--- Vision PRO from Apple.
+1. Incorporated into glasses, allowing users to summon an AI assistant anytime, anywhere.eg: `Vision PRO from Apple.
+
+2. **Embedded in Voice-Activated Speakers**: ChatGPT can be embedded into voice-activated speakers, such as the Echo series from Amazon, providing users with hands-free access to AI assistance at home or in the office. Users can simply speak commands or questions, and ChatGPT responds with relevant information or actions. 
+
 
