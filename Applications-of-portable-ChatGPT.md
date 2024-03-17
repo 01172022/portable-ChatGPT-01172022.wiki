@@ -1,4 +1,5 @@
 1. **Incorporated into glasses**, allowing users to summon an AI assistant anytime, anywhere.eg: `Vision PRO from Apple`.
+
 ![](https://github.com/01172022/portable-ChatGPT-01172022/assets/162575237/22989de7-1dad-45e7-8a64-6243134dc950)
 
 2. **Embedded in Voice-Activated Speakers**: ChatGPT can be embedded into `voice-activated speakers`, such as the Echo series from Amazon, providing users with hands-free access to AI assistance at home or in the office. Users can simply speak commands or questions, and ChatGPT responds with relevant information or actions. 
