@@ -7,7 +7,7 @@ Edge-AI MCU Capstone Projects
 
 3. Compact design for easy portability, suitable for various scenarios such as smart homes, and health monitoring.
 
-4. Large capacity battery with a focus on endurance capability.
+4. ` Large-capacity battery` with a focus on endurance capability.
 
 
 [https://rkuo2000.github.io/EdgeAI-course/lecture/2024/03/01/Edge-AI-MCU-Capstone-Projects.html](https://rkuo2000.github.io/EdgeAI-course/lecture/2024/03/01/Edge-AI-MCU-Capstone-Projects.html)
